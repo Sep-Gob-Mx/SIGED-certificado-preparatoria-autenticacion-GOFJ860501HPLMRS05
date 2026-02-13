@@ -1,0 +1,2 @@
+# SIGED-certificado-preparatoria-autenticacion-GOFJ860501HPLMRS05
+GOFJ860501HPLMRS05
